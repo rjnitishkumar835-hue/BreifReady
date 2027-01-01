@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Design tokens: one consistent type scale for the whole app.
+   A system font stack is used so the app renders identically offline. */
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+}
